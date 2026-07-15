@@ -48,7 +48,7 @@ export const demoSongs = [
     title: 'Maagato Mee Pandurang',
     artist: 'Vitthal Bhakti',
     album: 'Pandurang Bhakti',
-    coverImage: '/images/vitthal.jpg',
+    coverImage: '/images/vitthal2.jpg',
     audioFile: '/songs/Maagato_Mee_Pandurang.mp3',
     duration: 0,
     uploadedBy: 'user',
